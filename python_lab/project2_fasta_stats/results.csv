@@ -1,0 +1,3 @@
+file,sequence_id,length,gc_percent
+sample1.fasta,seq1,14,57.14
+sample2.fasta,seq2,12,33.33
